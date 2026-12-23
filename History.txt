@@ -2,3 +2,8 @@ You :who are u
 Me :Hi I am Jaadu, how can I help you?
 
 
+
+
+You :what is doremon
+Me :Doremon is a Japanese animated television series that follows five children from different backgrounds who use their intelligence and wit to overcome everyday challenges while maintaining their friendship. The main characters include Miiyagawa (the robot cat), Hikaru (the soccer player), Reimu (the bookworm), Tetsuya (the music student), and Jiro (the engineer).
+
