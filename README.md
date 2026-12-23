@@ -1,84 +1,55 @@
-# Jaadu - Local AI Chatbot 🤖
+# Jaadu AI Chatbot 🤖
 
-A Python-based local AI chatbot powered by **Ollama** and **DeepSeek-R1:7b**. Jaadu provides a simple GUI and CLI to interact with an AI model running locally on your computer.
+Jaadu is an offline AI-powered chatbot built with Python to solve coding problems, mathematical questions, and logical reasoning tasks without requiring an internet connection.
 
-## ✨ Features
+### 🧠 AI Model
+- **Model:** DeepSeek-R1:7b
+- **Runtime:** Ollama
+- **Type:** Reasoning-focused LLM
 
-- Local AI inference using Ollama.
-- DeepSeek-R1:7b model integration.
-- Tkinter-based graphical interface.
-- Command-line chatbot.
-- Persistent conversation history using text files.
-- Custom AI personality through `Instruction.txt`.
-- Scrollable chat history.
-- Background processing for AI responses.
+### ✨ Features
+- Offline coding problem solving.
+- Mathematical problem solving.
+- Programming concept explanations.
+- Code generation and debugging.
+- Interactive chat interface.
 
-## 🛠️ Tech Stack
-
+### 🛠️ Tech Stack
 - Python
-- Tkinter
 - Ollama
 - DeepSeek-R1:7b
-- Requests
-- JSON
-- Threading
 
-## 📂 Project Structure
+### ⚙️ Setup & Installation
 
-```text
-LocalAi/
-├── charBot.py
-├── ChatBotUi.py
-├── CodeWriterDeepSeek-r1.py
-├── Instruction.txt
-├── History.txt
-├── README.md
-└── .gitignore
-```
+**1. Install Python**
 
-## 🚀 Setup & Installation
+Download and install Python from [python.org](https://www.python.org/).
 
-**1. Clone Repository**
+**2. Install Ollama**
 
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Local-AI-Chatbot
-```
+Download Ollama from [ollama.com](https://ollama.com/).
 
-**2. Install Dependencies**
+**3. Download the AI model**
 
-```bash
-pip install requests
-```
-
-**3. Install Ollama**
-
-Download from https://ollama.com/download
-
-**4. Download Model**
+Open your terminal and run:
 
 ```bash
 ollama pull deepseek-r1:7b
 ```
 
-**5. Run GUI**
+**4. Install project dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**5. Run the chatbot**
 
 ```bash
 python ChatBotUi.py
 ```
 
-**CLI Version**
+Make sure Ollama is running before starting the chatbot.
 
-```bash
-python charBot.py
-```
-
-## ⚙️ How It Works
-
-1. Reads custom instructions from `Instruction.txt`.
-2. Loads previous conversations from `History.txt`.
-3. Combines history and user prompt.
-4. Sends the request to Ollama REST API.
-5. DeepSeek generates the response locally.
-6. Displays and saves the conversation.
-
+### 🎯 Purpose
+A personal offline AI assistant for coding, mathematics, and logical problem-solving.
